@@ -24,6 +24,7 @@ The "daily lesson" format is a specific genre: one small, self-contained unit of
 - [Language Transfer](https://www.languagetransfer.org/) — Free audio-based listen-and-repeat courses for 10+ languages. Donation-funded.
 - [Innovative Language (X-Pod101)](https://www.innovativelanguage.com/) — Daily podcast-style lessons for 34 languages, freemium.
 - [Duolingo](https://duolingo.com/) — The default, for better or worse. See also: [why some polyglots leave Duolingo](https://thedailylesson.com/alternatives/duolingo).
+- [Parle Français](https://getparle.app/app/) — Three- to five-minute beginner French speaking missions with short subtitled scenes, line replay and a spoken reply; four starter missions are free.
 
 ## Daily reading / vocabulary
 
