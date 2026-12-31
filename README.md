@@ -27,7 +27,7 @@ The "daily lesson" format is a specific genre: one small, self-contained unit of
 
 ## Daily reading / vocabulary
 
-- [Word of the Day (Word Orb)](https://wordorb.ai/api/word-of-the-day) — One word a day as JSON, with pronunciation, etymology and translations. No signup. *(Maintained by the stewards of this list.)*
+- [Word of the Day (Word Orb)](https://wordorb.ai/api/word-of-the-day) — One word a day as JSON, with pronunciation and etymology. No signup. *(Maintained by the stewards of this list.)*
 - [Merriam-Webster Word of the Day](https://www.merriam-webster.com/word-of-the-day) — Classic English word-of-the-day newsletter and podcast.
 - [Dictionary.com Word of the Day](https://www.dictionary.com/e/word-of-the-day/) — English word of the day.
 - [A.Word.A.Day (AWAD)](https://wordsmith.org/awad/) — Free daily word newsletter since 1994, 450K+ subscribers.
